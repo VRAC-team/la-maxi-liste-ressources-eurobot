@@ -612,6 +612,8 @@ Découpe laser, impréssion 3D, fraisage, tournage, ...
 
 [Github cajt/list_of_robot_electronics](https://github.com/cajt/list_of_robot_electronics) A list of resources, projects and products useful for robot electronics (Motor drivers, Actuators, Battery Management, )
 
+[Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — Index en anglais et en chinois pour repérer des simulateurs de robots mobiles et des ressources sur les capteurs, les actionneurs et la commande.
+
 Connecteurs/Sertissage:
 * [Common wire-to-board, wire-to-wire connectors, and crimp tools](http://www.mattmillman.com/info/crimpconnectors/)  
 * [DuPont and “DuPont” connectors](http://www.mattmillman.com/info/crimpconnectors/dupont-and-dupont-connectors/)
